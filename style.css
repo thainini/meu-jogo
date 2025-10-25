@@ -1,0 +1,230 @@
+/* ===== Estilo geral ===== */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-image: url('Imagem.png');
+    background-size: cover;
+    background-position: center;
+    color: black;
+    height: 100vh;
+    margin: 0;
+}
+
+/* ===== Menu inicial ===== */
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end; /* empurra os botões para baixo */
+    height: 100vh; /* ocupa toda a altura da tela */
+    padding-bottom: 250px; /* controla o quanto fica para baixo */
+}
+
+/* ===== Caixa translúcida atrás dos botões ===== */
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* espaço entre os botões */
+    flex-wrap: wrap; /* quebra linha se a tela for pequena */
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4); /* leve sombra */
+}
+
+/* ===== Botões ===== */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background: #165c18;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #45a049;
+}
+
+recuperar-container h2 {
+  color: white;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+/* ===== Formulário ===== */
+login-container h2 {
+  color: white;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+/* ===== Formulário de login ===== */
+#loginForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 350px;
+}
+
+#loginForm input {
+  margin-bottom: 10px;
+  padding: 10px;
+  width: 200px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* ===== Formulário ===== */
+#recuperarForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 350px;
+}
+
+#recuperarForm input {
+  margin-bottom: 10px;
+  padding: 10px;
+  width: 200px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+
+/* ===== Formulário ===== */
+cadastro-container h2 {
+  color: white;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+/* ===== Formulário de login ===== */
+#cadastroForm {
+  display: inline-block;
+  align-items: center;
+  margin-top: 200px;
+}
+
+#cadastroForm input {
+  margin-bottom: 10px;
+  padding: 10px;
+  width: 200px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* ===== Canvas do jogo ===== */
+canvas {
+    background: black;
+    display: inline-block;
+    margin-top: 30px;
+    margin: 20px auto;
+    border: 2px solid #fff;
+}
+
+.body.index {
+    background-image: url('Imagem.png');
+}
+
+/* ===== Fundo da área do jogo (opcional) ===== */
+.body.jogo {
+    margin-top: 50px;
+    display: inline-block;
+}
+
+/* ===== Pontuação ===== */
+p {
+    font-size: 18px;
+    color: white;
+    display: inline-block;
+}
+
+/* ===== Página "Sobre" com fundo preto opaco ===== */
+.sobre-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;        /* centraliza horizontalmente */
+    justify-content: center;    /* centraliza verticalmente */
+    text-align: center;
+    height: 90vh;
+    color: white;               /* texto branco */
+    background-color: #000;     /* fundo preto sólido */
+    padding: 15px;
+    border-radius: 15px;        /* bordas arredondadas */
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.8); /* sombra externa suave */
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Centraliza o container na tela mesmo com o body em flex */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Remove marcadores e melhora espaçamento da lista */
+.sobre-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 90px 0;
+}
+
+.sobre-container li {
+    margin-bottom: 5px;
+}
+
+
+/* ====================================================== */
+/* ===== NOVAS CONFIGURAÇÕES PARA CENTRALIZAR O JOGO ==== */
+/* ====================================================== */
+
+.container-jogo {
+    display: flex;
+    flex-direction: column;      /* empilha o canvas e os outros elementos */
+    align-items: center;         /* centraliza horizontalmente */
+    justify-content: center;     /* centraliza verticalmente */
+    height: 100vh;               /* ocupa a tela toda */
+    width: 100%;
+}
+
+/* ===== Canvas centralizado ===== */
+canvas {
+    background: black;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid #fff;
+}
+
+/* ===== Área com pontuação e botões ===== */
+.info-jogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* ===== Pontuação ===== */
+#pontuacao {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* ===== Botões lado a lado ===== */
+.botoes-jogo {
+    display: flex;
+    justify-content: center;
+    gap: 15px;                   /* espaço entre os botões */
+}
